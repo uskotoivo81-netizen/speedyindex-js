@@ -1,6 +1,6 @@
 {
   "name": "speedyindex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Node.js client for the SpeedyIndex API: Google, Bing and Yandex index checks, link indexing, Google Rank Tracker and webhooks.",
   "type": "module",
   "exports": {
@@ -10,7 +10,7 @@
   "files": ["src", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
   "scripts": { "test": "node --test test/*.test.js" },
-  "keywords": ["speedyindex", "seo", "google index checker", "indexing", "backlinks", "rank tracker", "serp", "bing", "yandex"],
+  "keywords": ["speedyindex", "seo", "google index checker", "indexing", "backlinks", "rank tracker", "serp", "bing", "yandex", "claude", "mcp"],
   "homepage": "https://en.speedyindex.com/api.php",
   "repository": { "type": "git", "url": "git+https://github.com/uskotoivo81-netizen/speedyindex-js.git" },
   "bugs": { "url": "https://github.com/uskotoivo81-netizen/speedyindex-js/issues" },

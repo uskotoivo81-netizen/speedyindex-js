@@ -10,6 +10,10 @@
 
 A Python version with a CLI is on PyPI as [`speedyindex`](https://pypi.org/project/speedyindex/).
 
+## No code: the same API from Claude
+
+If a teammate doesn't write JavaScript, they can run the same index checks, indexing tasks and backlink checks by asking Claude. SpeedyIndex is listed in the [Claude connectors directory](https://claude.ai/directory/connectors/speedyindex): in Claude, click **+** → **Plugins** → **Add or manage plugins**, search for SpeedyIndex, click **Connect** and paste the same API key. The walkthrough is on the [SpeedyIndex Claude connector page](https://en.speedyindex.com/claude-connector/?utm_source=npm&utm_medium=referral&utm_campaign=claude_directory_dec26). Tasks created from Claude appear in the same account, so `si.report(taskId, ...)` can read them.
+
 ## Install
 
 ```bash
